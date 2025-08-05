@@ -1,4 +1,4 @@
-# �� Hi there, I&#39;m Renuka!- �� I’m passionate about Full Stack Development
+# �� Hi there, I&#39;m Rahul!- �� I’m passionate about Full Stack Development
 Cybersecurity- �� Currently learning: Spring Boot, MongoDB, and GitHub Actions
 �� Fun Fact: I once debugged a 50-line error just by adding a semicolon
 ## ��️ Skills &amp; Tools
@@ -15,5 +15,5 @@ badge&amp;logo=git&amp;logoColor=white)
 stats.vercel.app/api?username=p2rahul&amp;show_icons=true))
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-
 langs/?username=renukacsit&amp;layout=compact)
-## �� Connect with Me- ✉️ Email: renuka@example.com- �� LinkedIn: [Renu
+## �� Connect with Me- ✉️ Email: rahulpawar12020@gmail.com.com- �� LinkedIn: [Rahul
 Profile](https://linkedin.com/in/renuka-example)
