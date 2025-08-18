@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm RAhul!
+# 👋 Hi there, I'm Rahul!
 
 - 💻 I’m passionate about Full Stack Development, Cloud Computing, and Open Source
 - 🌱 Currently learning Kubernetes, Docker, and CI/CD pipelines
